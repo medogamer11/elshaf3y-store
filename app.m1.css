@@ -56,3 +56,5 @@ html,body{height:auto!important;min-height:100%;overflow-x:hidden!important;over
 .md-tag{color:#c94b52;text-shadow:0 0 14px #c9141e5e}
 
 .md-tag{color:#eb5260}
+
+.an-field.mg-binding select{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit;padding:12px;font:inherit;color-scheme:dark}.an-field.mg-binding select:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
